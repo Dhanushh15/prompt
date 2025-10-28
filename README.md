@@ -14,7 +14,7 @@
 
 ## Installation
 
-  Go to  omkarkhot0500@gmail.com in google cloud console
+  Go to  dhanushsp71@gmail.com in google cloud console
   --> change My First Project to PromptVerse 
   ----> Credentials 
 
